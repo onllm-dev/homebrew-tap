@@ -1,26 +1,26 @@
 class Onwatch < Formula
   desc "CLI tool for tracking AI API quotas across multiple providers"
   homepage "https://github.com/onllm-dev/onwatch"
-  version "2.14.18"
+  version "2.14.19"
   license "GPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/onllm-dev/onwatch/releases/download/v2.14.18/onwatch-darwin-arm64"
-      sha256 "91e57e4706ae0e5e822b0983234c5a6b612fdc16a72c8f7b5d4090ce43cc07a3"
+      url "https://github.com/onllm-dev/onwatch/releases/download/v2.14.19/onwatch-darwin-arm64"
+      sha256 "e5f9b5315906e4c2dbd77ecf47820fbfb601c59c70c2cc152f2a0a7abcb28289"
     else
-      url "https://github.com/onllm-dev/onwatch/releases/download/v2.14.18/onwatch-darwin-amd64"
-      sha256 "8f8f7dd4872f897df472286c098a48bfb51ca1f94ab63576b3cab09f0965dbcb"
+      url "https://github.com/onllm-dev/onwatch/releases/download/v2.14.19/onwatch-darwin-amd64"
+      sha256 "35c574c84166463807ff01ede911cb593b2db4273529386066b0a2f46ed1c3b1"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/onllm-dev/onwatch/releases/download/v2.14.18/onwatch-linux-arm64"
-      sha256 "889ceecc95fd87dc118a824da00da3aeabe1e15912f33b65dd002673dab3386b"
+      url "https://github.com/onllm-dev/onwatch/releases/download/v2.14.19/onwatch-linux-arm64"
+      sha256 "763a91b74b1b21902ba2aa69b03f75944d1801ea5d53f5890025600e9bb2a187"
     else
-      url "https://github.com/onllm-dev/onwatch/releases/download/v2.14.18/onwatch-linux-amd64"
-      sha256 "f2e1809ba50d2f2dd3076722da12697cf5721cc9174ac38f23b707adfc2041a0"
+      url "https://github.com/onllm-dev/onwatch/releases/download/v2.14.19/onwatch-linux-amd64"
+      sha256 "a2241e484eda088729b83eea63b3d5184838475fe344a437e5e87b9d1e619ae2"
     end
   end
 
